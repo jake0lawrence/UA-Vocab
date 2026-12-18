@@ -30,7 +30,7 @@
         "sha256": "185f108882d024e880f4432bcaeac1bcaab7abd0596121b8581609945cf6a0b2",
         "rows": 12000
       },
-      "sha256": "f37e485feb56c8cab859e93f6cce4ff68cdf8578c4906b4824152bc8f42a23eb",
+      "sha256": "d2e51f1041ba554bfbeb562b26c78b6489eab9f118b49ea8bd22c3406f521d39",
       "version": "v0.2.0",
       "snapshot": "2026-07-14",
       "license": "CC-BY-4.0",
@@ -57,7 +57,7 @@
         "sha256": "07247fcd79b08475ecc98ace56e45d263046b093574fa96e64781688c30ab5ef",
         "rows": 6403
       },
-      "sha256": "a0ae33c3bdb8d177d4b1fd08558650ab0ce0bd3a1223677c3b9259f2cbbc5f03",
+      "sha256": "40c1b9d4d717c1f7875126351d006c2a8cd38669bc9ec6e273c94ad3c9e2d3a2",
       "version": "2026-09-23",
       "snapshot": "2026-07-23",
       "license": "CC-BY-NC-SA-4.0",
@@ -85,7 +85,7 @@
         "sha256": "9b3d054dc9611c8fe3b2c62ddf7edb513586e42faf39e23687e8bab9c5334aab",
         "rows": 929
       },
-      "sha256": "665f5bb8fe3088f88a1d5158188489d9f3cdb64ded3f9f13a9748ffda7e435e5",
+      "sha256": "9069450ba7dbfb32dc957c11f5a09d4a83ed11eb60a8673ef7951e3aaa2c7862",
       "version": "2026-09-23",
       "snapshot": "2026-07-27",
       "license": "CC-BY-4.0",
@@ -114,7 +114,7 @@
         "sha256": "904190e6e0a76acbf6e5c0f41fa1f171d71245bf616903e010055280703d17f8",
         "rows": 1000
       },
-      "sha256": "390856fcefc7822f32098ad2cb1a0cf16652dcba9ceae3b2a1467add98cae07b",
+      "sha256": "6c6c55cdbf2fe23c297ccadee34597c02ef30ea0207f4b3331211b2450be71ac",
       "version": "2026-09-23",
       "snapshot": "2026-07-28",
       "license": "CC-BY-4.0",
@@ -147,7 +147,7 @@
         "sha256": "fb40340e6829dba542a43679ff7c286c783a23fb950deee4bae338eebdd60a37",
         "rows": 1028
       },
-      "sha256": "6bd25f4ccef9677429138ea23cf00afea65363b27cc3bf4e42c6cc2e1f36f264",
+      "sha256": "7eca2f9fe7aae444c4e08afca163b1e354ecf1477c16f2d595d295a58a059171",
       "version": "2026-09-23",
       "snapshot": "2026-09-11",
       "license": "CC-BY-NC-SA-4.0",
@@ -176,7 +176,7 @@
         "sha256": "2df2019cd92a74b441c9304bf77b08a90aa6444a2c40b766d43fc9f10b262d62",
         "rows": 3157
       },
-      "sha256": "875c412e335e3e33af8c8ff651096a94aa13487eac44178f88bb1b471f489f42",
+      "sha256": "ba5484257b308d7597efcd9ec449e6ebbece054208070f729081e1e331ab816b",
       "version": "2026-09-23",
       "snapshot": "2026-09-11",
       "license": "CC-BY-SA-4.0",
@@ -204,7 +204,7 @@
         "sha256": "bc8178f7a6b2fcc20f4cad7629232c63ec4a796d3b538d03cf896cddfd0b1d92",
         "rows": 6219
       },
-      "sha256": "cf2cc70e8dd12899ccff3da8be3b044be288eade3fd5685d6684e6e936e00b3a",
+      "sha256": "18656b18631400ba12730b39a66004467b48e097c9f8b18acefa7b6ef16db1b0",
       "version": "2026-09-23",
       "snapshot": "2026-09-11",
       "license": "CC-BY-SA-4.0",
@@ -233,7 +233,7 @@
         "sha256": "5df3863cad89877048c6ddf937ba5d939c2f21fc574df0028065c174e2c2b92e",
         "rows": 12000
       },
-      "sha256": "37c22c6403b02d5a503c80fb673586e3451b1044e455ca616107eee778057702",
+      "sha256": "407c98fddf9d76b6b007c000145b555a755392b598da1a711b6dafc0b60ea70c",
       "version": "v1.0.2",
       "snapshot": "2026-10-01",
       "license": "CC-BY-SA-4.0",
