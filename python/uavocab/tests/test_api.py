@@ -105,14 +105,13 @@ def test_cross_tag_rows_carry_their_rule():
     assert strict["join"] == "pos-family"
 
 
-def test_off_list_lemma_falls_back_to_the_crosswalk_and_says_so():
-    # a Borodin headword the corpus never reached, but the profile levels
+def test_off_list_minimum_headword_has_no_level_and_says_so():
+    # a Borodin headword the corpus never reached: a minimum member, no level
     hit = lookup("абетка")
     assert hit is not None
     assert hit["on_list"] is False and hit["rank"] is None
-    assert hit["level"] in ("A1", "A2", "B1", "B2", "C1", None)
-    if hit["level"]:
-        assert "crosswalk" in hit["level_source"]
+    assert hit["level"] is None and hit["level_source"] is None
+    assert "crosswalk" not in hit
     assert hit["minimums"]["a2"] is True
 
 

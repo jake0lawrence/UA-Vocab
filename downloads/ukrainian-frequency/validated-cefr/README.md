@@ -38,8 +38,10 @@ provisional.
 The per-lemma levels are the work of the PULS authors, redistributed here **with
 their permission**, licensed **CC-BY-NC-SA 4.0** (the authors' decision of
 2026-09-24; NonCommercial, share-alike, attribution required). Attribution:
-Ukrainian Vocabulary Profile (PULS), Synchak, O., Starko, V., Burak, M., Svystun, M.,
-https://puls.peremova.org/. Cite as: Профіль української лексики (ПУЛЬС) / О. Синчак, В. Старко, М. Бурак, М. Свистун та ін. Львів: Школа української мови та культури УКУ, 2026. Only
+Original source: Synchak, O., Starko, V., Burak, M., & Svystun, M. (2026). Ukrainian Vocabulary Profile (PULS). Lviv: Ukrainian Language and Culture School at UCU. https://puls.peremova.org/.
+Related publication: Synchak, O., Starko, V., Burak, M., & Svystun, M. (2025). Corpus-based vocabulary profiling for Ukrainian: From lexical analysis to the PULS digital learning platform. Proceedings of eLex 2025, 476-498. https://elex.link/elex2025/wp-content/uploads/eLex2025-29-Synchak_etal.pdf.
+This deposit is a separate publication under J. Lawrence's authorship (the CEFR overlay and the matching method) and a dated snapshot of PULS, not an official or current release of the platform.
+The authors' own citation form in Ukrainian:  Профіль української лексики (ПУЛЬС) / О. Синчак, В. Старко, М. Бурак, М. Свистун та ін. Львів: Школа української мови та культури УКУ, 2026. Only
 the lemma-to-level assignment for lemmas already on the frequency list is
 redistributed; no definitions, examples, or other platform content are included.
 

@@ -3,6 +3,24 @@
 The package was published as `ukvocab` through 0.4.1 and as `uavocab` from
 0.5.0. Versions below 0.5.0 are on PyPI under the old name.
 
+## 0.6.0 (2026-12-18)
+
+- PULS attribution follows the authors' request (O. Synchak, 2026-12-18). The
+  validated overlay's citation now names the Ukrainian Vocabulary Profile
+  (Synchak, Starko, Burak and Svystun, 2026) as the original source and lists
+  the eLex 2025 paper separately as a related publication. The package says it
+  is a separate publication under J. Lawrence's authorship and a dated
+  snapshot (2026-07-23) of PULS, not an official or current release.
+- The minimums crosswalk is withdrawn. Its comparison of the 21-textbook PULS
+  profile against a single A1 or A2 lexical minimum was not sound, and uavocab.org
+  no longer publishes it. The `crosswalk` table is gone from the data and from
+  `sources()`, and `lookup()` no longer returns a `crosswalk` block or a level
+  for a lemma that is not on the frequency list (`level` and `level_source`
+  are `None` there). Minimum membership (`minimums.a1`, `minimums.a2`) and the
+  `borodin-a1` and `borodin-a2` known sets now read the two Borodin tables
+  directly: the matched lemma and each printed form of an entry.
+- The other tables are unchanged.
+
 ## 0.5.0 (2026-11-15)
 
 - Renamed from `ukvocab` to `uavocab`, the name of the site the data belongs

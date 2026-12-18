@@ -35,7 +35,6 @@ def __getattr__(name):
 
 
 LEVEL_SOURCE_VALIDATED = "PULS validated level, POS-aware join onto the frequency list (validated_cefr)"
-LEVEL_SOURCE_CROSSWALK = "PULS validated level via the crosswalk: lemma-string join, no part of speech (crosswalk)"
 
 
 def _reading(row: dict) -> dict:
@@ -68,25 +67,21 @@ def lookup(lemma: str, pos: Optional[str] = None) -> Optional[dict]:
     part of speech is returned; without it, the most frequent reading, and
     every other reading is listed under `readings` so a homograph is never
     silently collapsed. The level comes from the validated overlay when the
-    lemma is on the frequency list (POS-aware); otherwise from the crosswalk,
-    which joins by lemma string only, and `level_source` says which.
+    lemma is on the frequency list (POS-aware); a lemma off the list has none.
     """
     key = norm(lemma)
     readings = _store.frequency_by_key().get(key, [])
     if pos is not None:
         readings = [r for r in readings if r["pos"] == pos]
     primary = _reading(readings[0]) if readings else None
-    xw = _store.crosswalk_by_key().get(key)
-    if primary is None and xw is None:
+    in_minimum = key in _store.minimum_keys("A2")
+    if primary is None and not in_minimum:
         return None
 
     level = primary["level"] if primary else None
     level_source = LEVEL_SOURCE_VALIDATED if level else None
-    if level is None and xw and xw.get("validatedLevel"):
-        level = xw["validatedLevel"]
-        level_source = LEVEL_SOURCE_CROSSWALK
 
-    used = ["frequency", "validated_cefr", "crosswalk", "borodin_a1", "borodin_a2"]
+    used = ["frequency", "validated_cefr", "borodin_a1", "borodin_a2"]
     if primary is not None:
         used.append("stress")
     enrichment = _enrichment(key)
@@ -95,10 +90,10 @@ def lookup(lemma: str, pos: Optional[str] = None) -> Optional[dict]:
 
     return {
         "query": lemma,
-        "lemma": readings[0]["lemma"] if readings else (xw["lemma"] if xw else key),
+        "lemma": readings[0]["lemma"] if readings else key,
         "on_list": primary is not None,
         "rank": primary["rank"] if primary else None,
-        "pos": primary["pos"] if primary else (xw.get("pos") if xw else None),
+        "pos": primary["pos"] if primary else None,
         "count": primary["count"] if primary else None,
         "permille": primary["permille"] if primary else None,
         "freq_band": primary["freq_band"] if primary else None,
@@ -108,18 +103,11 @@ def lookup(lemma: str, pos: Optional[str] = None) -> Optional[dict]:
         "stress": primary["stress"] if primary else None,
         "readings": [_reading(r) for r in _store.frequency_by_key().get(key, [])],
         "minimums": {
-            "a1": key in _store.crosswalk_volume_keys("A1"),
-            "a2": key in _store.crosswalk_volume_keys("A2"),
+            "a1": key in _store.minimum_keys("A1"),
+            "a2": key in _store.minimum_keys("A2"),
             "a1_entries": [r["entry"] for r in _store.borodin_keys("a1").get(key, [])],
             "a2_entries": [r["entry"] for r in _store.borodin_keys("a2").get(key, [])],
         },
-        "crosswalk": {
-            "class": xw["class"],
-            "volume": xw.get("volume"),
-            "validated_level": xw.get("validatedLevel"),
-            "relative": xw.get("relative"),
-            "relative_via": xw.get("relativeVia"),
-        } if xw else None,
         "enrichment": enrichment,
         "sources": {name: _store.source_of(name) for name in used},
     }
@@ -134,7 +122,7 @@ def levels(lemmas: Iterable[str]) -> Dict[str, dict]:
         if hit is None:
             out[lemma] = {"level": None, "level_source": None, "rank": None, "pos": None, "source": None}
             continue
-        src_name = "validated_cefr" if hit["level_source"] == LEVEL_SOURCE_VALIDATED else ("crosswalk" if hit["level"] else None)
+        src_name = "validated_cefr" if hit["level_source"] == LEVEL_SOURCE_VALIDATED else None
         out[lemma] = {
             "level": hit["level"],
             "level_source": hit["level_source"],
@@ -160,9 +148,9 @@ def _resolve_known(known_set: KnownSet):
         if tag.upper() in LEVELS:
             return _store.level_set(tag.upper()), f"every validated lemma at or below {tag.upper()}", ["validated_cefr", "frequency"]
         if tag.lower() in ("borodin-a1", "a1-minimum"):
-            return _store.crosswalk_volume_keys("A1"), "the Borodin A1 minimum (every headword, on or off the list)", ["crosswalk", "borodin_a1"]
+            return _store.minimum_keys("A1"), "the Borodin A1 minimum (every headword, on or off the list)", ["borodin_a1"]
         if tag.lower() in ("borodin-a2", "a2-minimum"):
-            return _store.crosswalk_volume_keys("A2"), "the Borodin A1 and A2 minimums (every headword, on or off the list)", ["crosswalk", "borodin_a1", "borodin_a2"]
+            return _store.minimum_keys("A2"), "the Borodin A1 and A2 minimums (every headword, on or off the list)", ["borodin_a1", "borodin_a2"]
         raise ValueError(f"unknown known_set name {known_set!r}: a level (A1..C1), 'borodin-a1', 'borodin-a2', an int, or an iterable of lemmas")
     return frozenset(norm(s) for s in known_set), "a caller-supplied set of lemmas", ["frequency"]
 

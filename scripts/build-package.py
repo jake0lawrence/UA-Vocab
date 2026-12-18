@@ -15,7 +15,7 @@
 # What ships, and what does not (infrastructure work order WO-1):
 #   ships:   the top-12,000 lemma list with ranks; the PULS CEFR overlay
 #            (validated levels only); the Borodin A1 and A2 minimums; the
-#            crosswalk; the B1 enrichment tables (aspect relations, government,
+#            B1 enrichment tables (aspect relations, government,
 #            collocations); the word-stress column (thread 07)
 #   does not: predicted levels (a separate file on the site, never merged),
 #            VESUM-derived wordform or lexicon data, anything under a
@@ -74,9 +74,9 @@ def _layout():
 DL, PKG, REGISTRY = _layout()
 OUT = os.path.join(PKG, "src", "uavocab", "data")
 
-PACKAGE_VERSION = "0.5.0"
+PACKAGE_VERSION = "0.6.0"
 COMBINED_LICENSE = "CC-BY-NC-SA-4.0"
-COMBINED_WHY = ("The PULS levels (the validated CEFR overlay, the crosswalk, the related-verb levels in the aspect table and the "
+COMBINED_WHY = ("The PULS levels (the validated CEFR overlay, the related-verb levels in the aspect table and the "
                 "puls_level column of the two Borodin tables) are CC BY-NC-SA 4.0 at the authors' decision (O. Synchak, 2026-09-24), "
                 "and NonCommercial and share-alike propagate to the combined work. They are the one NonCommercial component, redistributed "
                 "with the authors' permission; nothing else NonCommercial is shipped. The frequency list and the two Borodin minimums are "
@@ -85,7 +85,7 @@ COMBINED_WHY = ("The PULS levels (the validated CEFR overlay, the crosswalk, the
                 "The stress column is CC-BY-SA 4.0 (Wiktionary-derived rows) and stays its own table, joined on rank.")
 # The study's home since 2026-11-14 (src/lib/ukrainian-frequency/routes.mjs ORIGIN + HUB).
 # Every `url` below is an address that page actually has: a section id on
-# /research or the crosswalk page. package.test.js holds them to the page.
+# /research. package.test.js holds them to the page.
 SITE = "https://uavocab.org/research"
 CITE_AT = "uavocab.org/research"
 
@@ -120,8 +120,8 @@ DATASETS = [
         "license": "CC-BY-NC-SA-4.0",
         "title": "The PULS CEFR overlay: validated A1 to C1 levels on the top-12,000 list",
         "description": "Per lemma and part of speech, the onset level from the Ukrainian Vocabulary Profile (PULS), joined POS-aware onto the frequency list; the join column records how each row matched (pos-family, lemma-only, or one of ten declared cross-tag rules). Validated levels only; no predicted level is in this package.",
-        "attribution": "Ukrainian Vocabulary Profile (PULS), Synchak, O., Starko, V., Burak, M., Svystun, M., https://puls.peremova.org/ (eLex 2025). Per-lemma levels redistributed with the authors' permission (V. Starko, 2026-07), CC BY-NC-SA 4.0 at the authors' decision (O. Synchak, 2026-09-24). Cite as: Профіль української лексики (ПУЛЬС) / О. Синчак, В. Старко, М. Бурак, М. Свистун та ін. Львів: Школа української мови та культури УКУ, 2026. Snapshot of the published profile taken 2026-07-23; the profile is not final.",
-        "citation": "Synchak, O., Starko, V., Burak, M. and Svystun, M. (2025). Corpus-Based Vocabulary Profiling for Ukrainian: From Lexical Analysis to CEFR. eLex 2025. Joined onto the Ukrainian Frequency list (Lawrence, 2026).",
+        "attribution": "Original source: Synchak, O., Starko, V., Burak, M., & Svystun, M. (2026). Ukrainian Vocabulary Profile (PULS). Lviv: Ukrainian Language and Culture School at UCU. https://puls.peremova.org/. Related publication: Synchak, O., Starko, V., Burak, M., & Svystun, M. (2025). Corpus-based vocabulary profiling for Ukrainian: From lexical analysis to the PULS digital learning platform. Proceedings of eLex 2025, 476-498. Per-lemma levels redistributed with the authors' permission (V. Starko, 2026-07), CC BY-NC-SA 4.0 at the authors' decision (O. Synchak, 2026-09-24). This is a separate publication under J. Lawrence's authorship (the CEFR overlay and the matching method) and a dated snapshot of PULS taken 2026-07-23, not an official or current release of the platform.",
+        "citation": "Synchak, O., Starko, V., Burak, M. and Svystun, M. (2026). Ukrainian Vocabulary Profile (PULS). Lviv: Ukrainian Language and Culture School at UCU. https://puls.peremova.org/ (dated snapshot 2026-07-23, not an official release), joined onto the Ukrainian Frequency list (Lawrence, 2026).",
         "url": SITE + "#cefr-validated",
         "deposit": "validated-cefr",
     },
@@ -154,21 +154,6 @@ DATASETS = [
         "citation": "Borodin, K. and Lazarenko, O. (2026). 1000 i 1 slovo: Lexical Minimum in Ukrainian as a Foreign Language, Level A2. https://doi.org/10.11584/opus4-1448",
         "url": SITE + "#cefr-borodin-a2",
         "deposit": None,
-    },
-    {
-        "name": "crosswalk",
-        "file": "crosswalk.parquet",
-        "source": "minimums-crosswalk/v1.2.0/crosswalk.csv",
-        "types": {"rank": INT},
-        "version": "v1.2.0",
-        "snapshot": "2026-09-13",
-        "license": "CC-BY-NC-SA-4.0",
-        "title": "The minimums crosswalk: every lemma in the union of the two minimums and the validated profile, classified",
-        "description": "One row per lemma string in the union of the Borodin A1 and A2 minimums and the whole published PULS profile, joined by lemma string (no POS on the minimum side), with the class of each agreement or disagreement: agree, earlier, later, absent, beyond, unprofiled.",
-        "attribution": "Borodin and Turkevych (A1, https://doi.org/10.18452/28236) and Borodin and Lazarenko (A2, https://doi.org/10.11584/opus4-1448), CC-BY 4.0; Ukrainian Vocabulary Profile (PULS), Synchak, O., Starko, V., Burak, M., Svystun, M., by permission, CC BY-NC-SA 4.0; ranks from UberText 2.0 (lang-uk), CC-BY 4.0.",
-        "citation": "Lawrence, J. (2026). A crosswalk between the \"1000 i 1 slovo\" A1 and A2 lexical minimums and the validated Ukrainian Vocabulary Profile (v1.2.0). " + CITE_AT + ".",
-        "url": SITE + "/crosswalk",
-        "deposit": "minimums-crosswalk",
     },
     {
         "name": "b1_aspect",

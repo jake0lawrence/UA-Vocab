@@ -3,7 +3,7 @@
 The open Ukrainian vocabulary data behind [uavocab.org](https://uavocab.org),
 installable and offline: the top-12,000 lemma frequency list over UberText 2.0,
 the validated PULS CEFR overlay (A1 to C1), the Borodin A1 and A2 lexical
-minimums, the crosswalk between the minimums and the profile, the B1
+minimums, the B1
 enrichment tables (aspect relations, case government, collocations), and a
 per-lemma word-stress column. The study the data comes from, with its methods,
 findings and tools, is [uavocab.org/research](https://uavocab.org/research).
@@ -40,7 +40,7 @@ the new import.
 
 | function | returns |
 |---|---|
-| `lookup(lemma, pos=None)` | one lemma: `level`, `level_source`, `rank`, the frequency figures, the `stress` (primary stressed form, accepted variants, resolution status and note), every other reading of the spelling, minimum membership, the crosswalk class, and the B1 `enrichment` (aspect partners, government, collocations); `None` when no table knows the string |
+| `lookup(lemma, pos=None)` | one lemma: `level`, `level_source`, `rank`, the frequency figures, the `stress` (primary stressed form, accepted variants, resolution status and note), every other reading of the spelling, minimum membership, and the B1 `enrichment` (aspect partners, government, collocations); `None` when no table knows the string |
 | `levels(lemmas)` | batch: input string to `{level, level_source, rank, pos, source}` |
 | `coverage(lemmas, known_set)` | token coverage of a lemmatized text against a known set: a level (`"A2"` means every validated lemma at or below A2), `"borodin-a1"` / `"borodin-a2"`, an int N (top N of the list), or your own set of lemmas; reports the unknowns by frequency |
 | `sources()` | version, snapshot date, license, attribution, citation and SHA-256 per dataset, the combined license and why, and what is deliberately not shipped |
@@ -82,8 +82,8 @@ per-dataset terms and every attribution.
 
 ```
 Lawrence, J. (2026). uavocab: the Ukrainian Frequency datasets (top-12,000 lemma
-list, validated PULS CEFR overlay, Borodin A1/A2 minimums, crosswalk, B1
-enrichment tables, word stress), version 0.5.0. https://uavocab.org/research
+list, validated PULS CEFR overlay, Borodin A1/A2 minimums, B1
+enrichment tables, word stress), version 0.6.0. https://uavocab.org/research
 
 Upstream: Chaplynskyi, D. (2023). Introducing UberText 2.0: A Corpus of Modern
 Ukrainian at Scale. Proc. 2nd UNLP, ACL. | Synchak, O., Starko, V., Burak, M.,
@@ -97,6 +97,5 @@ https://github.com/lang-uk/ukrainian-word-stress
 
 Archived, DOI-minted copies of each dataset are listed in `sources()` under
 `conceptDoi` once they exist (today the frequency list, the stress column, the
-validated levels and the B1 tables; the crosswalk waits on a scope question to
-the profile's authors).
+validated levels and the B1 tables).
 Cite the concept DOI for the dataset you used.

@@ -1,6 +1,6 @@
 {
   "note": "Zenodo deposit registry for the Ukrainian Frequency datasets (WO-2). One deposit per dataset because the licenses differ. conceptDoi is the version-independent DOI Zenodo assigns on the first publish; scripts/ukrainian-frequency/zenodo-deposit.mjs fills it in and mints a new version DOI under it on every release. null means not deposited yet. The site pages and the uavocab package read this file; never hand-edit a DOI. A deposit may carry `contributors`: [{name: \"Last, First\", type?}], the named reviewers whose accepted corrections the next version carries, sent to Zenodo as contributors (Researcher by default). Add a name only after the person has agreed in writing (owner decision 2026-11-07: reviewers are credited on the dataset, not paid per answer).",
-  "sandbox": true,
+  "sandbox": false,
   "deposits": {
     "frequency": {
       "title": "Ukrainian Frequency: a lemma-based, coverage-graded open frequency list for modern Ukrainian (top 12,000, over UberText 2.0)",

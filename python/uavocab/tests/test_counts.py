@@ -69,7 +69,7 @@ def test_the_published_headline_counts():
     assert m["validated_cefr"]["rows"] == 6403
     assert m["borodin_a1"]["rows"] == 929
     assert m["borodin_a2"]["rows"] == 1000
-    assert m["crosswalk"]["rows"] == 10366
+    assert "crosswalk" not in m
 
 
 def test_nothing_predicted_is_shipped_and_puls_is_the_only_noncommercial_source():

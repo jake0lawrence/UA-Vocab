@@ -110,15 +110,10 @@ def stress_by_rank() -> Dict[int, dict]:
 
 
 @lru_cache(maxsize=None)
-def crosswalk_by_key() -> Dict[str, dict]:
-    return {norm(r["lemma"]): r for r in rows("crosswalk")}
-
-
-@lru_cache(maxsize=None)
 def borodin_keys(volume: str) -> Dict[str, List[dict]]:
     """norm(headword lemma) -> the matched entries of a Borodin volume. Only
-    matched entries carry a lemma; off-list headwords are reached through the
-    crosswalk's volume column instead."""
+    matched entries carry a lemma; off-list headwords are reached through
+    `minimum_keys`."""
     name = {"a1": "borodin_a1", "a2": "borodin_a2"}[volume]
     out: Dict[str, List[dict]] = {}
     for r in rows(name):
@@ -128,14 +123,19 @@ def borodin_keys(volume: str) -> Dict[str, List[dict]]:
 
 
 @lru_cache(maxsize=None)
-def crosswalk_volume_keys(volume: str) -> frozenset:
-    """Every lemma string a Borodin volume carries, on or off the frequency
-    list, as the crosswalk records it (a word in both volumes counts as A1)."""
+def minimum_keys(volume: str) -> frozenset:
+    """Every headword a Borodin volume carries, on or off the frequency list:
+    the matched lemma, and each comma-separated form of the printed entry.
+    A2 includes A1, as the A2 volume is read on top of the first."""
+    names = ["borodin_a1"] if volume == "A1" else ["borodin_a1", "borodin_a2"]
     keys = set()
-    for r in rows("crosswalk"):
-        v = r.get("volume")
-        if v == volume or (volume == "A2" and v == "A1"):
-            keys.add(norm(r["lemma"]))
+    for name in names:
+        for r in rows(name):
+            if r.get("matched") and r.get("lemma"):
+                keys.add(norm(r["lemma"]))
+            for form in str(r.get("entry") or "").split(","):
+                if form.strip():
+                    keys.add(norm(form))
     return frozenset(keys)
 
 
@@ -181,7 +181,7 @@ def top_n_set(n: int) -> frozenset:
 def clear_cache() -> None:
     """Drop every loaded table and index (tests, or long processes that want
     the memory back)."""
-    for fn in (manifest, table, rows, frequency_by_key, frequency_by_rank, level_by_rank, crosswalk_by_key, stress_by_rank,
-               borodin_keys, crosswalk_volume_keys, aspect_by_verb, government_by_verb, collocations_by_lemma,
+    for fn in (manifest, table, rows, frequency_by_key, frequency_by_rank, level_by_rank, stress_by_rank,
+               borodin_keys, minimum_keys, aspect_by_verb, government_by_verb, collocations_by_lemma,
                level_set, top_n_set):
         fn.cache_clear()
