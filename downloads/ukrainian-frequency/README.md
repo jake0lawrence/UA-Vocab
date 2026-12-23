@@ -20,7 +20,6 @@ This file is the map between them.
 | `cefr-overlay/` | When does one open course teach the word? (experimental, a cross-check only) | `lemmas.csv` | 2,326 | CC-BY-SA-4.0 |
 | `borodin-a1/` | How does the published A1 lexical minimum compare with the list? | `lemmas.csv` | 929 | CC-BY-4.0 |
 | `borodin-a2/` | The same for the A2 minimum, plus which topics the list misses | `lemmas.csv`, `themes.csv` | 1,000 | CC-BY-4.0 |
-| `minimums-crosswalk/` | Where do the two minimums and the validated profile agree or disagree? | `v1.2.0/crosswalk.csv` | 10,366 | CC-BY-NC-SA-4.0 |
 | `genre-split/` | Is an A2 word missing because it is rare, or because the corpus is news? | `entries.csv`, `themes.csv` | 936 | CC-BY-4.0 inputs |
 | `derussification/` | Which common words would an open style checker replace, and with what? | `lemmas.csv` | 87 | LGPL-2.1 |
 | `paradigms/` | How does the word sound, and what forms will a reader actually meet? | `lemmas.csv`, `forms.csv.gz` | 9,269 | CC-BY-SA-3.0 |
@@ -34,8 +33,8 @@ This file is the map between them.
 Ukrainian Vocabulary Profile (PULS) is licensed CC-BY-NC-SA-4.0 as a whole, the
 terms its authors decided on (O. Synchak, 2026-09-24); columns from other sources
 keep their own licenses, so a file with its level column dropped owes only what
-those columns owe. Frozen bundles from before that date (`minimums-crosswalk/v1.0.0`
-and `v1.1.0`, `profiler/v1.0.0` to `v1.1.0`) are kept byte-identical and still
+those columns owe. Frozen bundles from before that date (`profiler/v1.0.0` to
+`v1.1.0`) are kept byte-identical and still
 read CC-BY-SA in their own manifests; that marking is superseded and the levels
 in them are under the same NonCommercial terms. Cite the profile as its authors
 ask: Профіль української лексики (ПУЛЬС) / О. Синчак, В. Старко, М. Бурак, М. Свистун та ін. Львів: Школа української мови та культури УКУ, 2026.
@@ -97,12 +96,13 @@ itself, or go through `v0.2.0/crosswalk.csv`.
   keeps these files at this same path, `downloads/ukrainian-frequency/`, with
   the Zenodo datasheets and the Python package.
 - **In Python:** `pip install uavocab` (https://pypi.org/project/uavocab/)
-  ships the list, the validated levels, the two Borodin minimums, the
-  crosswalk, the B1 aspect, government and collocation tables and the stress
+  ships the list, the validated levels, the two Borodin minimums,
+  the B1 aspect, government and collocation tables and the stress
   column as Parquet, generated from the files here. It ships no predicted level.
 - **Archived with a DOI (Zenodo):** the list, https://doi.org/10.5281/zenodo.22823134,
-  and the stress column, https://doi.org/10.5281/zenodo.23092388. The
-  PULS-derived folders wait on the profile's published license notice.
+  the stress column, https://doi.org/10.5281/zenodo.23092388, the validated
+  levels, https://doi.org/10.5281/zenodo.24388000, and the B1 tables,
+  https://doi.org/10.5281/zenodo.24388339.
 
 ## Where the files are used
 
@@ -123,7 +123,7 @@ itself, or go through `v0.2.0/crosswalk.csv`.
 
 ## Integrity
 
-Versioned folders (`v0.1.0/`, `v0.2.0/`, `stress/`, `minimums-crosswalk/`,
+Versioned folders (`v0.1.0/`, `v0.2.0/`, `stress/`,
 `profiler/`, `vocab-test/`) carry `manifest.json` and `SHA256SUMS`; check a
 folder with `sha256sum -c SHA256SUMS` from inside it, or every folder at once
 with `python3 scripts/verify.py` in the GitHub repository. A released version is

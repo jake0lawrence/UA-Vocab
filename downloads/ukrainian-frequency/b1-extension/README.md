@@ -101,6 +101,10 @@ Ukrainian replacement tables, run on every token; a hit drops the sentence).
 
 ## License and attribution
 
+Original source: Synchak, O., Starko, V., Burak, M., & Svystun, M. (2026). Ukrainian Vocabulary Profile (PULS). Lviv: Ukrainian Language and Culture School at UCU. https://puls.peremova.org/.
+Related publication: Synchak, O., Starko, V., Burak, M., & Svystun, M. (2025). Corpus-based vocabulary profiling for Ukrainian: From lexical analysis to the PULS digital learning platform. Proceedings of eLex 2025, 476-498. https://elex.link/elex2025/wp-content/uploads/eLex2025-29-Synchak_etal.pdf.
+This is a separate publication under J. Lawrence's authorship and uses a dated snapshot of PULS (2026-07-23), not an official or current release of the platform.
+
 Counts and derived statistics: CC-BY-SA 4.0. Levels: Ukrainian Vocabulary
 Profile (PULS), Synchak, O., Starko, V., Burak, M., Svystun, M., https://puls.peremova.org/,
 redistributed with the authors' permission, CC BY-NC-SA 4.0 at their decision

@@ -3,8 +3,7 @@
 The open data behind [uavocab.org](https://uavocab.org): a lemma-based frequency list of
 modern Ukrainian (the 12,000 most frequent lemmas, ranked over the UberText 2.0
 corpus), the stress of every one of those words, CEFR levels from the validated
-PULS profile, the two published A1 and A2 lexical minimums and how they line up
-with that profile, B1 tables for aspect, case government, collocations and
+PULS profile, the two published A1 and A2 lexical minimums, B1 tables for aspect, case government, collocations and
 multiword expressions, and the rest of the Ukrainian Frequency study's
 releases. Every file is here exactly as it was published, with its checksums,
 its license and a README that says how it was made.
@@ -44,7 +43,6 @@ its license and a README that says how it was made.
 | [`cefr-overlay/`](downloads/ukrainian-frequency/cefr-overlay) | When does one open course teach the word? (experimental, a cross-check only) | `lemmas.csv` | 2,326 | CC-BY-SA-4.0 |
 | [`borodin-a1/`](downloads/ukrainian-frequency/borodin-a1) | How does the published A1 lexical minimum compare with the list? | `lemmas.csv` | 929 | CC-BY-4.0 |
 | [`borodin-a2/`](downloads/ukrainian-frequency/borodin-a2) | The same for the A2 minimum, plus which topics the list misses | `lemmas.csv`, `themes.csv` | 1,000 | CC-BY-4.0 |
-| [`minimums-crosswalk/`](downloads/ukrainian-frequency/minimums-crosswalk) | Where do the two minimums and the validated profile agree or disagree? | `v1.2.0/crosswalk.csv` | 10,366 | CC-BY-NC-SA-4.0 |
 | [`genre-split/`](downloads/ukrainian-frequency/genre-split) | Is an A2 word missing because it is rare, or because the corpus is news? | `entries.csv`, `themes.csv` | 936 | CC-BY-4.0 inputs |
 | [`derussification/`](downloads/ukrainian-frequency/derussification) | Which common words would an open style checker replace, and with what? | `lemmas.csv` | 87 | LGPL-2.1 |
 | [`paradigms/`](downloads/ukrainian-frequency/paradigms) | How does the word sound, and what forms will a reader actually meet? | `lemmas.csv`, `forms.csv.gz` | 9,269 | CC-BY-SA-3.0 |

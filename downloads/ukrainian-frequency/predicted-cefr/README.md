@@ -97,6 +97,10 @@ Synchak, O., Starko, V., Burak, M., Svystun, M., by permission, CC BY-NC-SA 4.0 
 the authors' decision), so the predictions carry its terms; ranks from UberText
 2.0 (lang-uk, CC-BY). The predictions are ours, never the profile's.
 
+Original source: Synchak, O., Starko, V., Burak, M., & Svystun, M. (2026). Ukrainian Vocabulary Profile (PULS). Lviv: Ukrainian Language and Culture School at UCU. https://puls.peremova.org/.
+Related publication: Synchak, O., Starko, V., Burak, M., & Svystun, M. (2025). Corpus-based vocabulary profiling for Ukrainian: From lexical analysis to the PULS digital learning platform. Proceedings of eLex 2025, 476-498. https://elex.link/elex2025/wp-content/uploads/eLex2025-29-Synchak_etal.pdf.
+This is a separate publication under J. Lawrence's authorship and uses a dated snapshot of PULS (2026-07-23), not an official or current release of the platform.
+
 ## Where it fits
 
 There is no `lemmas.csv` in this folder: the per-lemma table is

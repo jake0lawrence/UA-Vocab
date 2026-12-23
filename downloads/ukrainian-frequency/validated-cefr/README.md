@@ -57,8 +57,6 @@ join on `rank`, not on `lemma`.
 - `../cefr-overlay/` is an older, unvalidated course overlay, kept as a
   cross-check against this file (45.5 percent exact, 86.6 percent within one
   level, on the 1,976 lemmas both label).
-- `../minimums-crosswalk/` compares the two Borodin lexical minimums with the
-  whole profile, not only this top-12,000 slice.
 - `../b1-extension/` starts from the 1,604 lemmas labeled B1 here.
 
 Used by the CEFR thread of the research page, the text profiler (its "known

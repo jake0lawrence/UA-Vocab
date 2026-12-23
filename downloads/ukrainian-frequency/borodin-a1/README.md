@@ -23,8 +23,7 @@ Where it fits: this is the syllabus side of the A1 comparison. The research
 page reads it for the two-source consensus (how many of the joined lemmas
 the validated profile also puts at A1) and for the teachability trade (the
 share of running text the matched lemmas cover, against a same-size
-frequency core). ../minimums-crosswalk/ classifies every disagreement
-between this volume, the A2 volume and the whole profile; the text profiler
+frequency core). The text profiler
 offers it as a known-word set; the ukvocab Python package ships it; and its
 multiword entries are the phrase rows of ../b1-extension/multiword.csv. The
 sibling volume is ../borodin-a2/.

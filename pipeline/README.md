@@ -38,7 +38,6 @@ withheld (see the last table), so they do not run from this repository.
 
 | Script | Builds | Needs |
 |---|---|---|
-| [`build-minimums.mjs`](scripts/ukrainian-frequency/build-minimums.mjs) | the crosswalk of the Borodin minimums against the validated profile (minimums-crosswalk/) | `puls-cefr.raw.csv`, the full PULS harvest, made by permission and not redistributed; the profile is at puls.peremova.org |
 | [`build-profiler.mjs`](scripts/ukrainian-frequency/build-profiler.mjs) | the text profiler's lexicon bundle (profiler/) | `b1-aspect.json`, whose verb rows carry the VESUM lexicon's aspect tag beside the PULS and Wiktionary ones |
 | [`build-vocab-test.mjs`](scripts/ukrainian-frequency/build-vocab-test.mjs) | the vocabulary-size test's item bank (vocab-test/) | `uk-lexicon-dict_uk.txt.gz`, 333,097 headwords of the dict_uk project used to reject pseudowords that are real words; dict_uk is VESUM's source, so it is not redistributed here (extraction recipe in its SOURCE.md) |
 
@@ -113,6 +112,7 @@ reads them documents what it needs rather than running here.
 
 | Script | Why it is not here |
 |---|---|
+| `build-minimums.mjs` | the crosswalk it builds was withdrawn on 2026-12-18 |
 | `build-package.py` | published at scripts/build-package.py, where it reads downloads/ |
 | `build-descriptors.mjs` | typesets the PDFs in downloads/ukrainian-frequency/descriptors/ from the Zenodo deposit bundle; deposit tooling, not derivation |
 | `zenodo-deposit.mjs` | Zenodo deposit tooling (credentials, the private deposit engine); the datasheets and registry/zenodo.json are what it publishes |

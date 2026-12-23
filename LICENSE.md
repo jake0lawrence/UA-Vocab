@@ -15,7 +15,6 @@ authoritative for its own files**; this page is the summary.
 | [`cefr-overlay/`](downloads/ukrainian-frequency/cefr-overlay) | CC-BY-SA-4.0 |
 | [`borodin-a1/`](downloads/ukrainian-frequency/borodin-a1) | CC-BY-4.0 |
 | [`borodin-a2/`](downloads/ukrainian-frequency/borodin-a2) | CC-BY-4.0 |
-| [`minimums-crosswalk/`](downloads/ukrainian-frequency/minimums-crosswalk) | CC-BY-NC-SA-4.0 |
 | [`genre-split/`](downloads/ukrainian-frequency/genre-split) | CC-BY-4.0 inputs |
 | [`derussification/`](downloads/ukrainian-frequency/derussification) | LGPL-2.1 |
 | [`paradigms/`](downloads/ukrainian-frequency/paradigms) | CC-BY-SA-3.0 |
@@ -29,8 +28,8 @@ authoritative for its own files**; this page is the summary.
 Ukrainian Vocabulary Profile (PULS) is licensed CC-BY-NC-SA-4.0 as a whole, the
 terms its authors decided on (O. Synchak, 2026-09-24); columns from other sources
 keep their own licenses, so a file with its level column dropped owes only what
-those columns owe. Frozen bundles from before that date (`minimums-crosswalk/v1.0.0`
-and `v1.1.0`, `profiler/v1.0.0` to `v1.1.0`) are kept byte-identical and still
+those columns owe. Frozen bundles from before that date (`profiler/v1.0.0` to
+`v1.1.0`) are kept byte-identical and still
 read CC-BY-SA in their own manifests; that marking is superseded and the levels
 in them are under the same NonCommercial terms. Cite the profile as its authors
 ask: Профіль української лексики (ПУЛЬС) / О. Синчак, В. Старко, М. Бурак, М. Свистун та ін. Львів: Школа української мови та культури УКУ, 2026.

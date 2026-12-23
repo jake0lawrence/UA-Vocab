@@ -32,8 +32,7 @@ measures the step from the A1 volume (../borodin-a1/): how many entries are
 carried over and how much deeper in the corpus the new ones sit. themes.csv
 shows which semantic fields a news-heavy frequency list misses, and
 ../genre-split/ tests that directly by looking up every word entry here in
-same-size fiction and news lists. ../minimums-crosswalk/ classifies every
-disagreement between the two volumes and the whole validated profile; the
+same-size fiction and news lists. The
 text profiler offers it as a known-word set; the ukvocab Python package
 ships it; and its multiword entries are the phrase rows of
 ../b1-extension/multiword.csv.

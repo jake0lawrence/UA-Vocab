@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: Lawrence
     given-names: Jake
-abstract: "Open, lemma-based language-learning data for modern Ukrainian: the 12,000 most frequent lemmas ranked over UberText 2.0, the stress of every one, validated CEFR levels from the PULS profile, the Borodin A1 and A2 lexical minimums and their crosswalk to the profile, and B1 enrichment tables. Licenses differ by folder (CC BY 4.0, CC BY-SA, CC BY-NC-SA 4.0 for PULS-derived levels, LGPL-2.1 for the derussification table); see LICENSE.md."
+abstract: "Open, lemma-based language-learning data for modern Ukrainian: the 12,000 most frequent lemmas ranked over UberText 2.0, the stress of every one, validated CEFR levels from the PULS profile, the Borodin A1 and A2 lexical minimums, and B1 enrichment tables. Licenses differ by folder (CC BY 4.0, CC BY-SA, CC BY-NC-SA 4.0 for PULS-derived levels, LGPL-2.1 for the derussification table); see LICENSE.md."
 keywords:
   - Ukrainian
   - frequency list

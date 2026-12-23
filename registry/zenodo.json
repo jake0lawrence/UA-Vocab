@@ -41,16 +41,24 @@
           "date": "2026-11-20",
           "url": "https://zenodo.org/records/24388001"
         }
-      ]
+      ],
+      "awaiting": {
+        "files": [
+          "README.md"
+        ],
+        "why": "the citation wording changed on 2026-12-18 and the record still carries the old one, pending the PULS authors' answer",
+        "then": "once they answer, cut a new version (npm run uk-freq:zenodo-publish) and drop `awaiting` from zenodo.json"
+      }
     },
     "minimums-crosswalk": {
       "title": "A crosswalk of the Ukrainian lexical minimums (Borodin et al., A1 and A2) against the validated Ukrainian Vocabulary Profile",
       "license": "CC-BY-NC-SA-4.0",
       "hold": true,
-      "holdReason": "Every row carries a PULS level (CC-BY-NC-SA-4.0 since 2026-09-24). The license notice the hold waited on is posted (https://puls.peremova.org/terms, read 2026-11-20), but the crosswalk carries levels for all 10,194 profiled lemmas, past the list's scope the authors were told about; held until they answer the scope question of 2026-11-15 (docs/ukrainian-frequency/puls-correspondence.md).",
+      "holdReason": "Withdrawn on 2026-12-18. Never minted; stays held.",
       "conceptDoi": null,
       "conceptRecordId": null,
-      "versions": []
+      "versions": [],
+      "withdrawn": "2026-12-18"
     },
     "b1-enrichment": {
       "title": "Ukrainian Frequency: the B1 enrichment tables (aspect relations, case government, collocations)",
@@ -67,7 +75,14 @@
           "date": "2026-11-20",
           "url": "https://zenodo.org/records/24388340"
         }
-      ]
+      ],
+      "awaiting": {
+        "files": [
+          "README.md"
+        ],
+        "why": "the citation wording changed on 2026-12-18 and the record still carries the old one, pending the PULS authors' answer",
+        "then": "once they answer, cut a new version (npm run uk-freq:zenodo-publish) and drop `awaiting` from zenodo.json"
+      }
     },
     "stress": {
       "title": "Ukrainian Frequency: word stress for every lemma of the top-12,000 list (over ukrainian-word-stress, en.wiktionary and uk.wiktionary)",
