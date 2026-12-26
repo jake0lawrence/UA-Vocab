@@ -17,7 +17,7 @@
       "conceptDoi": "10.5281/zenodo.24388000",
       "license": "CC-BY-NC-SA-4.0",
       "pdf": "validated-cefr-2026-09-13.pdf",
-      "htmlSha256": "b9d5f320ed2646bbecaf78c516ef20b0fb77d082329249f59d950ed318097944"
+      "htmlSha256": "52089fcc550218d8b3eddda2cc68c7062f441fa71a273b778834d5af011c73de"
     },
     "stress": {
       "title": "Ukrainian Frequency: word stress for every lemma of the top-12,000 list (over ukrainian-word-stress, en.wiktionary and uk.wiktionary)",

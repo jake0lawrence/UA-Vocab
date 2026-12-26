@@ -17,7 +17,7 @@ The full published PULS list was harvested from the public browse interface (`sc
 
 - Definitions, examples, guidewords, thematic groups, word families, or any other platform content. Only the factual lemma-to-level assignment for lemmas already on the frequency list is redistributed.
 - Predicted levels. The site's gap-fill model predicts levels for the uncovered lemmas in a separate file; none of it is here, and none of it is ever merged into this table.
-- The 3,803 PULS lemma strings that are not on the top-12,000 list (they appear in the crosswalk deposit, by lemma string).
+- The 3,803 PULS lemma strings that are not on the top-12,000 list. This project does not publish them.
 
 ## Known defects
 
@@ -28,7 +28,7 @@ The full published PULS list was harvested from the public browse interface (`sc
 
 ## Intended uses
 
-Grading vocabulary by an expert-validated CEFR level; building level-aware known-word sets for coverage profiling; measuring how a syllabus or word list sits against a validated profile (the crosswalk deposit does this for the two Ukrainian lexical minimums); a validated label set for research on level prediction, with the caveats above.
+Grading vocabulary by an expert-validated CEFR level; building level-aware known-word sets for coverage profiling; measuring how a syllabus or word list sits against a validated profile; a validated label set for research on level prediction, with the caveats above.
 
 ## Unintended uses
 

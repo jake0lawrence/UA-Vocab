@@ -102,6 +102,8 @@ reads them documents what it needs rather than running here.
 | `uk-dimlex/attestation.json` | lemmatized through VESUM, and used only for an upstream note; VESUM (brown-uk/dict_uk) is CC BY-NC-SA and the study never redistributes it |
 | `uk-lexicon-dict_uk.txt.gz` | dict_uk headwords (VESUM's source project); not redistributed, see its SOURCE.md for the extraction recipe |
 | `lemmatizer-roundtrip.json` | the hosted lemmatizer's round trip, VESUM output; VESUM (brown-uk/dict_uk) is CC BY-NC-SA and the study never redistributes it |
+| `lemmatizer-benchmark.json` | the lemmatizer benchmark: VESUM-based output and examples from non-commercial corpora; rebuilt by scripts/benchmarks/lemmatizer |
+| `lemmatizer-benchmark-2.json` | the second lemmatizer benchmark: VESUM-based output and examples from non-commercial corpora; made once by scripts/benchmarks/lemmatizer/run-2.mjs |
 | `uk-wiktionary-presence.json` | an upstream worklist check; carries a contact address |
 | `review-ledger.json` | the continuous review's ledger of production checks; operations |
 | `review-baseline.json` | the continuous review's baseline; operations |
@@ -121,6 +123,7 @@ reads them documents what it needs rather than running here.
 | `review-on-deploy.mjs` | dispatches the continuous review after a deploy; operations |
 | `lemmatizer-roundtrip.mjs` | drives the hosted lemmatizer, which runs VESUM server-side |
 | `lemmatizer-cold-start.mjs` | drives the hosted lemmatizer, which runs VESUM server-side |
+| `build-lemmatizer-frequency.mjs` | writes the headword counts the hosted lemmatizer ships with, into the service's own source tree; the counts are the list's own `lemmas.csv` |
 | `hf-cards.mjs` | drafts Hugging Face cards for the registry listings; outreach |
 | `contrib-fetch-evidence.mjs` | drafts upstream worklists; outreach, nothing submitted from the repository |
 | `contrib-fetch-ukwiktionary.mjs` | drafts upstream worklists; outreach, and it carries a contact address |

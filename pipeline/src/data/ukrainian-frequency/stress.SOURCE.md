@@ -164,6 +164,26 @@ provenance label, 140 of them `dictionary` rows the rebuild calls
 fixes the run needed in the ported stages are in the extractor's history;
 `docs/ukrainian-frequency/stress-column.md` has the reading.
 
+## December dump read (2026-12-23)
+
+`extract-stress.py` with `--names --library-context` was run twice on one
+machine with every input fixed except the uk.wiktionary pages-articles dump
+(20261101, then 20261201; both checked against the published sha1 sums). The
+two builds are identical in every row and field, so no new version was cut.
+Against the committed snapshot both give the same result: one in-scope row
+(південно-західний, the stanza-dependent compound above), 14 proper-noun rows
+(out of scope; several are names the uk.wikipedia stage did not return this
+time, behind 429s), and 203 rows that differ only in provenance label.
+
+uk.wiktionary is moving entries from the `{{=uk=}}` header to
+`= {{-uk-}} =`. The extractor read only the first, skipping 234 list-word pages
+on the November dump and 253 on December's (191 and 209 of them with a
+readable stress). It reads both since this date. No row of the column changes,
+but the old parser would have reported робота, робити, лінія and ділянка as
+having lost their uk.wiktionary stress. Of the disagreements the fix exposes,
+монета́ (the dictionary and the column have моне́та) is an upstream error; the
+rest are marks on one-syllable words.
+
 ## Open tasks
 
 - Settle the compound convention for v1.0.1 (en.wiktionary's full form

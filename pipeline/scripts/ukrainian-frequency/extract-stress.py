@@ -314,11 +314,16 @@ POSMAP_UK = [("імен", "NOUN"), ("ім ", "NOUN"), ("сущ", "NOUN"), ("пр
              ("присл", "ADV"), ("займ", "PRON"), ("числ", "NUM"), ("прийм", "ADP"), ("спол", "CONJ"), ("част", "PART"),
              ("вигук", "INTJ")]
 UK_TEMPLATE = re.compile(r"\{\{\s*((?:імен|ім|сущ|прізв|дієсл|прикм|присл|займ|числ|прийм|спол|част|вигук)[^\s|}]*)\s+uk\b([^\n]*)")
+# A page's language sections. uk.wiktionary writes the Ukrainian header as
+# {{=uk=}} and, on pages reworked since late 2026, as = {{-uk-}} =. Reading only
+# the first silently drops the headword stress of every reworked page.
+UK_SECTION = re.compile(r"\{\{=uk=\}\}|^=[ \t]*\{\{-uk-\}\}[ \t]*=[ \t]*$", re.M)
+NEXT_SECTION = re.compile(r"\{\{=[a-z-]+=\}\}|^=[ \t]*\{\{-[a-z-]+-\}\}[ \t]*=[ \t]*$", re.M)
 UK_SYLLABLES = re.compile(r"склади\s*=\s*(\{\{склади\|[^}]*\}\}|[^|}\n]+)")
 
 
 def uk_entries(wikitext):
-    """Entries of a uk.wiktionary page, read from the {{=uk=}} section. A page
+    """Entries of a uk.wiktionary page, read from its Ukrainian section. A page
     with homonyms splits into `== headword ==` chunks (the headword carries the
     stress); a page with one entry has no such heading, and the stress is in
     the inflection template's `склади=` parameter ({{склади|лю|ди́|на}} or
@@ -326,10 +331,10 @@ def uk_entries(wikitext):
     a ''' '''-bold headword under `== Українська ==`, which the dump does not
     use, so the stage found nothing; caught by the end-to-end re-run.)"""
     out = []
-    if not wikitext or "{{=uk=}}" not in wikitext:
+    start = UK_SECTION.search(wikitext or "")
+    if not start:
         return out
-    sec = wikitext.split("{{=uk=}}", 1)[1]
-    sec = re.split(r"\{\{=[a-z-]+=\}\}", sec, maxsplit=1)[0]
+    sec = NEXT_SECTION.split(wikitext[start.end():], maxsplit=1)[0]
     heads = list(re.finditer(r"^==\s*([^=\n]+?)\s*==\s*$", sec, re.M))
     chunks = [(h.group(1), sec[h.end():(heads[i + 1].start() if i + 1 < len(heads) else len(sec))]) for i, h in enumerate(heads)] or [(None, sec)]
     for heading, chunk in chunks:

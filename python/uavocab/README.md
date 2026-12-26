@@ -86,9 +86,13 @@ list, validated PULS CEFR overlay, Borodin A1/A2 minimums, B1
 enrichment tables, word stress), version 0.6.0. https://uavocab.org/research
 
 Upstream: Chaplynskyi, D. (2023). Introducing UberText 2.0: A Corpus of Modern
-Ukrainian at Scale. Proc. 2nd UNLP, ACL. | Synchak, O., Starko, V., Burak, M.,
-Svystun, M. (2025). Corpus-Based Vocabulary Profiling for Ukrainian: From
-Lexical Analysis to CEFR. eLex 2025; PULS, puls.peremova.org. | Borodin, K. and
+Ukrainian at Scale. Proc. 2nd UNLP, ACL. | Original source of the levels:
+Synchak, O., Starko, V., Burak, M., & Svystun, M. (2026). Ukrainian Vocabulary
+Profile (PULS). Lviv: Ukrainian Language and Culture School at UCU.
+https://puls.peremova.org/. Related publication: Synchak, O., Starko, V.,
+Burak, M., & Svystun, M. (2025). Corpus-based vocabulary profiling for
+Ukrainian: From lexical analysis to the PULS digital learning platform.
+Proceedings of eLex 2025, 476-498. | Borodin, K. and
 Turkevych, O. 1000 i 1 slovo, A1. https://doi.org/10.18452/28236 | Borodin, K.
 and Lazarenko, O. (2026). 1000 i 1 slovo, A2. https://doi.org/10.11584/opus4-1448
 | Syvokon, O. and Chaplynskyi, D. (lang-uk). ukrainian-word-stress, MIT.
