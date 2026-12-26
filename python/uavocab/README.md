@@ -83,7 +83,7 @@ per-dataset terms and every attribution.
 ```
 Lawrence, J. (2026). uavocab: the Ukrainian Frequency datasets (top-12,000 lemma
 list, validated PULS CEFR overlay, Borodin A1/A2 minimums, B1
-enrichment tables, word stress), version 0.6.0. https://uavocab.org/research
+enrichment tables, word stress), version 0.6.1. https://uavocab.org/research
 
 Upstream: Chaplynskyi, D. (2023). Introducing UberText 2.0: A Corpus of Modern
 Ukrainian at Scale. Proc. 2nd UNLP, ACL. | Original source of the levels:

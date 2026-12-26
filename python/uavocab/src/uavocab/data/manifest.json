@@ -1,6 +1,6 @@
 {
   "package": "uavocab",
-  "packageVersion": "0.6.0",
+  "packageVersion": "0.6.1",
   "generatedBy": "build-package.py (scripts/build-package.py in https://github.com/jake0lawrence/UA-Vocab), from the release files under downloads/ukrainian-frequency",
   "site": "https://uavocab.org/research",
   "combinedLicense": "CC-BY-NC-SA-4.0",

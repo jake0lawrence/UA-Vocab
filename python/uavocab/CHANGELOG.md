@@ -3,6 +3,13 @@
 The package was published as `ukvocab` through 0.4.1 and as `uavocab` from
 0.5.0. Versions below 0.5.0 are on PyPI under the old name.
 
+## 0.6.1 (2026-12-25)
+
+- The README, which PyPI shows as the project page, cites the PULS paper by the
+  title its authors give and names the original source of the levels. The
+  license file already did in 0.6.0.
+- No data or code change.
+
 ## 0.6.0 (2026-12-18)
 
 - PULS attribution follows the authors' request (O. Synchak, 2026-12-18). The

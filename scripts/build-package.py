@@ -74,7 +74,7 @@ def _layout():
 DL, PKG, REGISTRY = _layout()
 OUT = os.path.join(PKG, "src", "uavocab", "data")
 
-PACKAGE_VERSION = "0.6.0"
+PACKAGE_VERSION = "0.6.1"
 COMBINED_LICENSE = "CC-BY-NC-SA-4.0"
 COMBINED_WHY = ("The PULS levels (the validated CEFR overlay, the related-verb levels in the aspect table and the "
                 "puls_level column of the two Borodin tables) are CC BY-NC-SA 4.0 at the authors' decision (O. Synchak, 2026-09-24), "

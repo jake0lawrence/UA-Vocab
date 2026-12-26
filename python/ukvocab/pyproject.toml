@@ -10,7 +10,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ukvocab"
-version = "0.6.0"
+version = "0.6.1"
 description = "Renamed: this package is now uavocab (pip install uavocab). Installing ukvocab installs uavocab and keeps `import ukvocab` working."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -24,7 +24,7 @@ classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
 ]
-dependencies = ["uavocab>=0.6.0"]
+dependencies = ["uavocab>=0.6.1"]
 
 [project.urls]
 "New name: uavocab" = "https://pypi.org/project/uavocab/"
